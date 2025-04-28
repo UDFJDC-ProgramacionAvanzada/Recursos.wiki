@@ -437,5 +437,4 @@ Ahora el objetivo es cambiar el valor de la propiedad `likes`. Para hacer esto n
 
 # **Reto**
 
-Crear una aplicación en React que represente una lista de tareas. Una tarea tiene un nombre, una descripción y un estado (creada, en progreso, completada). La aplicación deberá mostrar 10 tareas, cada una con un nombre diferente. Utilize un componente denominado Taks para definir una tarea y un componente denominado List para definir la lista de tareas.
-de
+Crear una aplicación en React que represente una lista de tareas. Una tarea tiene un nombre, una descripción y un estado (creada, en progreso, completada). La aplicación deberá mostrar 10 tareas, cada una con un nombre diferente. Utilize un componente denominado _Task_ para definir una tarea y un componente denominado _TaskList_ para definir la lista de tareas.
