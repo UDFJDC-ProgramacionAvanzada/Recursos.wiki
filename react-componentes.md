@@ -435,6 +435,6 @@ Ahora cuando se hace clic en cada botón se podrá ver el mensaje en la consola 
 
 Ahora el objetivo es cambiar el valor de la propiedad `likes`. Para hacer esto necesitamos introducir el concepto de estado. Esto lo veremos en un siguiente tutorial.
 
-# **El concepto de estado**
+# **Reto**
 
 Crear una aplicación en React que represente una lista de tareas. Una tarea tiene un nombre, una descripción y un estado (creada, en progreso, completada).
