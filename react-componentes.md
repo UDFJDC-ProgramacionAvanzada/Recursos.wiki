@@ -223,8 +223,6 @@ La vista del componente en el navegador quedará así:
 
 Una aplicación web puede crearse mediante el uso y reuso de varios componentes. Reutilicemos el componente anterior así:
 
-\
-
 
     import React from "react";
 
@@ -436,3 +434,7 @@ Ahora cuando se hace clic en cada botón se podrá ver el mensaje en la consola 
 # **El concepto de estado**
 
 Ahora el objetivo es cambiar el valor de la propiedad `likes`. Para hacer esto necesitamos introducir el concepto de estado. Esto lo veremos en un siguiente tutorial.
+
+# **El concepto de estado**
+
+Crear una aplicación en React que represente una lista de tareas. Una tarea tiene un nombre, una descripción y un estado (creada, en progreso, completada).
