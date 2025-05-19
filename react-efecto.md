@@ -47,62 +47,48 @@ Ahora, el parámetro dependencies toma como valor un arreglo de dos valores, la 
 
 # **Creación de un hook de efecto sencillo.**
 
-Para la creación de nuestro primer hook de efecto empezaremos creando un nuevo proyecto. No se le olvide instalar los paquetes de bootstrap. Cree un componente llamado ImageViewer, dentro de ese componente ubique el siguiente contenido:
+Para la creación de nuestro primer hook de efecto empezaremos creando un nuevo proyecto `npx create-react-app effect`. Instale los paquetes de Bootstrap `npm install react-bootstrap bootstrap`. 
+
+Cree un componente llamado ImageViewer y dentro de ese componente ubique el siguiente contenido:
 
     import { useEffect, useState } from "react";
+import Card from "react-bootstrap/Card";
+import Col from "react-bootstrap/Col";
 
-    import Card from "react-bootstrap/Card";
+function ImageViewer() {
+  const [width, setWidth] = useState(100);
+  const [height, setHeight] = useState(100);
+  const [image, setImage] = useState("https://dummyimage.com/100x100.png");
 
-    import Col from "react-bootstrap/Col";
+  const handleWidthUpdate = (e) => {
+    setWidth(e.target.value);
+  };
 
+  const handleHeightUpdate = (e) => {
+    setHeight(e.target.value);
+  };
 
-    function ImageViewer() {
+  return (
+    <Col>
+      <Card style={{ width: "18rem" }}>
+        <Card.Body className="mb-3">
+          <Card.Title>Custom Size Image</Card.Title>
+          <Card.Text>
+            <label>Width: </label>
+            <input value={width} onChange={handleWidthUpdate}></input>
+          </Card.Text>
+          <Card.Text>
+            <label>height: </label>
+            <input value={height} onChange={handleHeightUpdate}></input>
+          </Card.Text>
+        </Card.Body>
+      </Card>
+      <img alt={"Test"} src={image} />
+    </Col>
+  );
+}
 
-       const [width, setWidth] = useState(100);
-
-       const [height, setHeight] = useState(100);
-
-       const [image, setImage] = useState("https://dummyimage.com/100x100.png")
-
-       const handleWidthUpdate = (e) => {
-
-           setWidth(e.target.value);
-
-       }
-
-       const handleHeightUpdate = (e) => {
-
-           setHeight(e.target.value);
-
-       }
-
-       return (
-
-         <Col>
-
-         <Card style={{ width: "18rem" }}>
-
-           <Card.Body className="mb-3">
-
-             <Card.Title>Custom Size Image</Card.Title>
-
-             <Card.Text><h2>Width:</h2><input value={width} onChange={handleWidthUpdate}></input></Card.Text>
-
-             <Card.Text><h2>Height:</h2><input value={height} onChange={handleHeightUpdate}></input></Card.Text>
-
-           </Card.Body>
-
-         </Card>
-
-         <img src={image}/>
-
-       </Col>
-
-       );
-
-      }
-
-    export default ImageViewer;
+export default ImageViewer;
 
 Antes de ejecutar el proyecto, modifique el archivo index.js para que el renderizado haga referencia al nuevo componente que hemos creado, su código al interior del archivo index.js debería verse de la siguiente forma:
 
