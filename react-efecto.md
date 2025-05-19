@@ -46,7 +46,6 @@ Analicemos este ejemplo antes de implementar nuestro propio hook de efecto. El p
 
 Ahora, el parámetro dependencies toma como valor un arreglo de dos valores, la URL del servidor y el id del canal del servidor al que nos queremos conectar. Estos valores que tenemos dentro del arreglo se caracterizan por ser valores “reactivos” dado que como se ve en la imagen de la interfaz, pueden ser cambiados por el usuario en cualquier momento.
 
-
 # **Creación de un hook de efecto sencillo.**
 
 Para la creación de nuestro primer hook de efecto empezaremos creando un nuevo proyecto `npx create-react-app effect`. Instale los paquetes de Bootstrap `npm install react-bootstrap bootstrap`. 
@@ -92,44 +91,26 @@ function ImageViewer() {
 }
 
 export default ImageViewer;
-```JavaScript
+```
 
 Antes de ejecutar el proyecto, modifique el archivo index.js para que el renderizado haga referencia al nuevo componente que hemos creado, su código al interior del archivo index.js debería verse de la siguiente forma:
 
-    import React from 'react';
+```
+import ReactDOM from "react-dom/client";
+import Container from "react-bootstrap/Container";
+import Row from "react-bootstrap/Row";
+import ImageViewer from "./ImageViewer";
+import "bootstrap/dist/css/bootstrap.min.css";
 
-    import ReactDOM from 'react-dom/client';
-
-    import './index.css';
-
-    import App from './App';
-
-    import reportWebVitals from './reportWebVitals';
-
-    import ImageViewer from './components/ImageViewer';
-
-    import Container from "react-bootstrap/Container";
-
-    import Row from "react-bootstrap/Row";
-
-
-
-    const root = ReactDOM.createRoot(document.getElementById('root'));
-
-    root.render(
-
-     <Container className="mt-3">
-
-     <Row>
-
-       <ImageViewer />
-
-     </Row>
-
-     </Container>
-
-    );
-
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(
+  <Container className="mt-3">
+    <Row>
+      <ImageViewer />
+    </Row>
+  </Container>
+);
+```
 
 Si inicia el proyecto verá que el proyecto se ve de la siguiente forma:
 
