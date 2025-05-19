@@ -142,6 +142,16 @@ Si abre la consola de desarrollador del browser y se dirige a la sección de red
 
 Ahora si vuelve a ver su consola de desarrollador del browser, podrá ver que se están haciendo peticiones constantemente para obtener la imagen, esto sucede dado que React está constantemente renderizando los cambios de la interfaz, cómo no hemos definido las dependencias “reactivas” del hook se seguirán haciendo bastantes peticiones. para esto agregaremos como segunda parámetro al hook, un arreglo que contenga nuestro dos variables, width y height.
 
+```JavaScript
+  useEffect(() => {
+    fetch("https://dummyimage.com/" + width + "x" + height + ".png")
+      .then((data) => data.blob())
+      .then((blob) => {
+        setImage(URL.createObjectURL(blob));
+      });
+  }, [width, height]);
+```
+
 Ahora cada vez que usted cambia el valor en cualquiera de esos dos valores el useEfect se llamará y se realizará la función definida en el setup. 
 
 
