@@ -14,6 +14,7 @@ El parámetro `setup` será la definición de la lógica del efecto que se esper
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeXq1aOKlXHfqki41iiWVwoA6ZZ0DZ38h16mR7CpEoy3ro9cYgoh5pi-WT3io85KQjFLU0WVdCt25uEWPFK7NMceMwh-JXSECQ76gokz_cKxsPApeLxVpxo9N9MMwcUs_fhUzw220ETb9WBHUHBGzw2KBPe?key=d_d0OcIOpDF8oSm8X_BRqA)
 
+```    
     import { useEffect } from 'react';
 
     import { createConnection } from './chat.js';
@@ -39,6 +40,7 @@ El parámetro `setup` será la definición de la lógica del efecto que se esper
      // ...
 
     }
+``` 
 
 Analicemos este ejemplo antes de implementar nuestro propio hook de efecto. El parámetro setup, toma como valor una arrow function que se encarga de crear una conexión, para luego conectarse y dar como respuesta el método que desconecta al usuario al final. Esta sintaxis es un poco confusa, sin embargo el retorno del arrow function solo será utilizado cuando se realice un nuevo renderizado del componente o cuando se desmonte, por lo tanto, la respuesta de la arrow function que se define, es el mecanismo que le damos a React para garantizar la limpieza del estado y la conexión con los sistemas externos.
 
@@ -51,7 +53,8 @@ Para la creación de nuestro primer hook de efecto empezaremos creando un nuevo 
 
 Cree un componente llamado ImageViewer y dentro de ese componente ubique el siguiente contenido:
 
-    import { useEffect, useState } from "react";
+```JavaScript
+import { useEffect, useState } from "react";
 import Card from "react-bootstrap/Card";
 import Col from "react-bootstrap/Col";
 
@@ -89,6 +92,7 @@ function ImageViewer() {
 }
 
 export default ImageViewer;
+```JavaScript
 
 Antes de ejecutar el proyecto, modifique el archivo index.js para que el renderizado haga referencia al nuevo componente que hemos creado, su código al interior del archivo index.js debería verse de la siguiente forma:
 
