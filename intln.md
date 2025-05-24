@@ -1,6 +1,6 @@
 Para comenzar haga un fork a este repositorio:
 
-    https://github.com/isis3710-uniandes/i18n
+`https://github.com/UDFJDC-ProgramacionAvanzada/i18n`
 
 Clone su repositorio bifurcado, instale las dependencias con `npm install` y ejecute el proyecto con `npm start`.
 
@@ -118,8 +118,6 @@ En este ejemplo, se cambia el encabezado de la columna Position (archivo jobsLis
 
 
 # **Retos**
-
-\
 
 
 - Agregue a la tabla una nueva columna que represente el número de visitas a la oferta. Localice el formato de ese número para que aparezcan los separadores de miles, por ejemplo, 100,250.
