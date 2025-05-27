@@ -12,7 +12,7 @@ En el código fuente de la aplicación, todas las cadenas de texto están direct
 
 # **Instalar librería React Intl**
 
-El proceso de internacionalización inicia con la instalación de la librería React Intl. Para ello, dentro de la carpeta del proyecto, ejecute el comando `npm install react-intl --save`.
+El proceso de internacionalización inicia con la instalación de la librería React Intl. Para ello, dentro de la carpeta del proyecto, ejecute el comando `npm install react-intl --save --legacy-peer-deps`.
 
 Defina como componente principal a IntlProvider el cual es provisto por React Intl. Por tanto, modifique el archivo src/index.js así:
 
