@@ -5,3 +5,4 @@ Programación Avazanda - Recursos
 * [El hook de efecto](react-efecto)
 * [Menús y navegación](navegacion)
 * [React Intln](intln)
+* [Testing en React](testing-react)
