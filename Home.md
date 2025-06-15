@@ -8,3 +8,4 @@ Programación Avazanda - Recursos
 * [Testing en React](testing-react)
 * [Nest.js - Aplicación vacía](nest-empty)
 * [Nest.js - Persistencia](nest-persistencia)
+* [Nest.js - Lógica](nest-logica)
