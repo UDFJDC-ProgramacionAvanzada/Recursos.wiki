@@ -10,4 +10,4 @@ Programación Avazanda - Recursos
 * [Nest.js - Persistencia](nest-persistencia)
 * [Nest.js - Lógica](nest-logica)
 * [Nest.js - Controladores](controladores)
-* [Nest.js - Pruebas del API](pruebas-api)
+* [Nest.js - Diseño del API](diseno-api)
